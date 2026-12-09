@@ -23,7 +23,7 @@ A self-hosted lab running Debian with Docker, backed by 15 TB of NFS storage:
 
 * Dev tools: Gitea for git hosting, Jenkins for CI, Portainer for container management
 * Media: Immich photo library with CUDA-accelerated ML, Stash for media archive
-* AI: Open WebUI in front of local LLMs on a GPU rig
+* AI: Open WebUI in front of llama-swap, which hot-swaps local LLMs behind an OpenAI-compatible API on a GPU rig
 * Data: InfluxDB for metrics, nginx-proxy for reverse proxying
 
 ## Fun Project
