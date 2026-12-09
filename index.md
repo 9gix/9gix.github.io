@@ -22,7 +22,7 @@ Core stack: Python, CI/CD and release automation, Docker, AWS/Azure.
 A self-hosted lab running Debian with Docker, backed by 15 TB of NFS storage:
 
 * Dev tools: Gitea for git hosting, Jenkins for CI, Portainer for container management
-* Media: Immich photo library with CUDA-accelerated ML, Stash for media archive
+* Media: Immich photo library with CUDA-accelerated ML
 * AI: Open WebUI in front of llama-swap, which hot-swaps local LLMs behind an OpenAI-compatible API on a GPU rig
 * Data: InfluxDB for metrics, nginx-proxy for reverse proxying
 
