@@ -3,9 +3,8 @@
 ## LLM Tooling (2026)
 
 pi coding-agent extensions. pi-timestamp injects cache-safe wall-clock time
-into conversations without breaking prompt caching; pi-arena races local and
-hosted models on the same prompt with a persistent leaderboard — built for
-local-LLM workflows.
+into conversations without breaking prompt caching, so the model always knows
+what time it is.
 
 [Source](https://github.com/9gix/pi-timestamp)
 
