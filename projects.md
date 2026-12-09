@@ -7,6 +7,7 @@ into conversations without breaking prompt caching, so the model always knows
 what time it is.
 
 [Source](https://github.com/9gix/pi-timestamp)
+[npm](https://www.npmjs.com/package/@9gix/pi-timestamp)
 
 ## Algo Trading (2026)
 
