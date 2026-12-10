@@ -3,20 +3,18 @@
 ## LLM Tooling (2026)
 
 pi coding-agent extensions. pi-timestamp injects cache-safe wall-clock time
-into conversations without breaking prompt caching, so the model always knows
-what time it is.
+into conversations without breaking prompt caching.
 
 [Source](https://github.com/9gix/pi-timestamp)
 [npm](https://www.npmjs.com/package/@9gix/pi-timestamp)
 
 ## Algo Trading (2026)
 
-A self-contained research pipeline for US Tech 100 index CFDs: a Dockerized
-Jenkins job harvests IG.com market data into InfluxDB, and strategies are
-screened with event-driven backtesting (nautilus_trader), a fill model verified
-against 657 real fills, and walk-forward gates. ~900 parameter cells across a
-dozen families screened so far, all rejected at the gates — currently testing
-macro-announcement reactions. (Private repo)
+A self-contained research pipeline for index CFDs: a Dockerized Jenkins job
+harvests IG.com market data into InfluxDB, and strategies are screened with
+event-driven backtesting (nautilus_trader) under walk-forward gates.
+~900 parameter cells screened so far; currently exploring macro-announcement
+reactions. (Private repo)
 
 ## Snow Days (2015)
 
