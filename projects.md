@@ -39,17 +39,17 @@ with zero third-party dependencies at NUS Hack & Roll 2015.
 [Source](https://github.com/9gix/rocket)
 [Launch](https://9gix.github.io/rocket/)
 
-## Hacklish (2013)
+## Hacklish (2013) — Retired
 
 Google App Engine prototype that substitutes lengthy phrases with concise
-wording — a minimalism experiment, no database.
+wording — a minimalism experiment, no database. Demo offline; source remains.
 
 [Source](https://github.com/9gix/hacklish)
 
-## Singapore Bus Service Visualizer (2012)
+## Singapore Bus Service Visualizer (2012) — Retired
 
 Google App Engine web app that plots bus services around your home or
-workplace in Singapore.
+workplace in Singapore. Demo offline; source remains.
 
 [Source](https://github.com/9gix/gohome)
 
